@@ -10,6 +10,7 @@ import {
   validateContact,
   visibleItems,
 } from "./cart.mjs";
+import { interpretFormSubmitResponse } from "./formsubmit.mjs";
 
 const ORDER_INBOX = ["thekneedyloaf", "gmail.com"].join("@");
 const ENDPOINT = `https://formsubmit.co/ajax/${ORDER_INBOX}`;
@@ -355,8 +356,8 @@ async function onSubmit(event) {
       body: JSON.stringify(payload),
     });
     const body = await response.json().catch(() => ({}));
-    const failed = !response.ok || body.success === false || body.success === "false";
-    if (failed) throw new Error("FormSubmit rejected the order");
+    const result = interpretFormSubmitResponse(response.ok, body);
+    if (!result.ok) throw new Error("FormSubmit rejected the order");
     showSuccess(customerRecap({ name, phone, pickupDay: day, summary }));
     Object.keys(qty).forEach((key) => delete qty[key]);
     saveQty();

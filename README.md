@@ -60,9 +60,9 @@ The bakery photos live in `assets/`. Cards and the photo gallery read paths from
 
 The pickup cart lets someone add items with + and −, see a running total, and enter their name, phone, preferred pickup day, and notes. The page will not send an order under the $10 minimum. Payment is at pickup. Nothing on the page charges a card.
 
-Sending uses [FormSubmit](https://formsubmit.co) (no backend). The message goes to `thekneedyloaf@gmail.com`. That address is not written in the page text; `js/main.js` assembles it only for the form request. The email body is the order summary: items, quantities, line prices, free cookie, total, and "Payment is at pickup."
+Sending uses [FormSubmit](https://formsubmit.co) (no backend). The message goes to `thekneedyloaf@gmail.com`. That address is not written in the page text; `js/main.js` assembles it only for the form request. The email body is the order summary: items, quantities, line prices, free cookie, total, and the prepaid payment note.
 
-FormSubmit needs a one-time activation. The first real submission emails the inbox a confirmation link, and someone has to click it. Until that click, the form will show an error and Instagram or the phone still work. This project did not send that test, so the inbox is not activated yet.
+FormSubmit needs a one-time activation. The first submission emails `thekneedyloaf@gmail.com` an "Activate Form" link (check Spam and Promotions if it is not in the inbox). FormSubmit holds submissions for 30 days and delivers them after someone clicks that link. The page treats that activation response as received, not as a failed order. Other FormSubmit errors still show the fallback to Instagram or the phone.
 
 After activation, FormSubmit can give you a random address hash. Replace the inbox in `js/main.js` with that hash if you want the Gmail address out of the script too.
 
@@ -90,5 +90,5 @@ The site is the folder itself. It is served on GitHub Pages at https://thekneedy
 ## Check the cart math
 
 ```bash
-node --test tests/cart.test.mjs
+node --test tests/formsubmit.test.mjs
 ```
