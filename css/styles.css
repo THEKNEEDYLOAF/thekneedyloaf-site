@@ -600,8 +600,10 @@ textarea[aria-invalid="true"] { border-color: #7A2E1E; }
 .legal {
   margin: 1rem auto;
   max-width: 36rem;
-  color: var(--ink);
-  font-weight: 700;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.45;
 }
 
 .qr { margin: 1rem auto 0; max-width: 22rem; }
