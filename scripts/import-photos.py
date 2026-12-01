@@ -24,7 +24,6 @@ NAMES = {
     "08-scored-loaf": "scored-loaf.jpg",
     "09-two-loaves": "two-loaves.jpg",
     "10-jalapeno-cheddar": "jalapeno-cheddar.jpg",
-    "11-sundried-tomato": "sundried-tomato.jpg",
     "12-pumpkin-loaf": "pumpkin-loaf.jpg",
     "13-plain-crumb": "plain-crumb.jpg",
 }

@@ -49,12 +49,13 @@ The bakery photos live in `assets/`. Cards and the photo gallery read paths from
 - 3 cheese blend: `three-cheese.jpg`
 - Jalapeño cheddar: `jalapeno-cheddar.jpg`
 - Cranberry pecan: `cranberry-pecan.jpg`
+- Guava and cream cheese: `guava-cream-cheese.jpg`
 - Pepperoni and mozzarella: `pepperoni-loaf.jpg`. The caption says pepperoni only.
 - Seasonal pumpkin-shaped loaf: `pumpkin-loaf.jpg`
 - Bagels: `bagels.jpg`, shown once above the bagel list, not on a single flavor
 - Large stuffed cookies: `cookies.jpg` (marshmallow in the center)
 - Spanish-style rolls: `rolls.jpg`
-- Gallery only: `cheesy-loaf-crumb.jpg`, `loaf-crumb-golden.jpg`, and `sundried-tomato.jpg`. Those are not for sale.
+- Gallery only: `cheesy-loaf-crumb.jpg` and `loaf-crumb-golden.jpg`. Those are extra crumb shots to look at.
 
 ## How orders work
 
