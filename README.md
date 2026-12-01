@@ -46,6 +46,7 @@ Do not put a street address anywhere on the site. Pickup copy stays: "Home picku
 The bakery photos live in `assets/`. Cards and the photo gallery read paths from `data/menu.json`.
 
 - Plain sourdough: `scored-loaf.jpg`, `two-loaves.jpg`, `plain-crumb.jpg` (also the hero)
+- 3 cheese blend: `three-cheese.jpg`
 - Jalapeño cheddar: `jalapeno-cheddar.jpg`
 - Cranberry pecan: `cranberry-pecan.jpg`
 - Pepperoni and mozzarella: `pepperoni-loaf.jpg`. The caption says pepperoni only.
