@@ -2,10 +2,9 @@
 """Write qr/qrcode.png and qr/qrcode.svg for The Kneedy Loaf.
 
 Uses high error correction (H) and a 4-module quiet zone.
-The live site URL is not known yet, so the default is a placeholder on the
-reserved .example domain. Re-run this once the public address exists:
+Default address is the live site:
 
-    python3 scripts/generate-qr.py https://your-real-address.example
+    python3 scripts/generate-qr.py https://thekneedyloaf.com
 """
 
 from __future__ import annotations
@@ -15,7 +14,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_URL = "https://thekneedyloaf.example/placeholder-replace-with-live-site-url"
+DEFAULT_URL = "https://thekneedyloaf.com"
 
 
 def main() -> int:
@@ -24,7 +23,7 @@ def main() -> int:
         "url",
         nargs="?",
         default=DEFAULT_URL,
-        help="Address the QR code should open. Defaults to a placeholder.",
+        help="Address the QR code should open. Defaults to https://thekneedyloaf.com.",
     )
     parser.add_argument(
         "--out",
@@ -62,7 +61,7 @@ def main() -> int:
     (out / "ENCODED-URL.txt").write_text(url + "\n", encoding="utf-8")
     print(f"Wrote {png_path}")
     print(f"Wrote {svg_path}")
-    if url == DEFAULT_URL or ".example" in url or "placeholder" in url:
+    if ".example" in url or "placeholder" in url:
         print("This is still a placeholder. Re-run with the live site URL before printing.")
     return 0
 

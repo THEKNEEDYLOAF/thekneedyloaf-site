@@ -69,26 +69,22 @@ The other path is the **Order on Instagram** button, which opens `https://ig.me/
 
 ## QR code
 
-`qr/qrcode.png` and `qr/qrcode.svg` are placeholders. They use high error correction and a quiet zone, and they point at a reserved `.example` address, not a live site.
+`qr/qrcode.png` and `qr/qrcode.svg` open https://thekneedyloaf.com. They use high error correction and a quiet zone.
 
-When the public URL is known:
+To regenerate:
 
 ```bash
 python3 -m pip install segno
-python3 scripts/generate-qr.py https://the-real-site-address
+python3 scripts/generate-qr.py https://thekneedyloaf.com
 ```
-
-Commit the new PNG and SVG and publish again before anyone prints the code.
 
 ## Publish
 
-The site is the folder itself. These hosts can serve it with no build:
+The site is the folder itself. It is served on GitHub Pages at https://thekneedyloaf.com (custom domain; `CNAME` in the repo root). Paths inside the site are relative, so the folder can also be uploaded as-is to any static host.
 
-- **GitHub Pages:** push the folder and set Pages to the branch root.
+- **GitHub Pages:** push the folder and set Pages to the branch root, with the custom domain `thekneedyloaf.com`.
 - **Netlify:** deploy the folder. Build command stays empty. Publish directory is the root.
 - **Vercel:** import the folder as a static site. No framework preset and no build command.
-
-Use HTTPS. After the address is final, regenerate the QR code and deploy once more.
 
 ## Check the cart math
 

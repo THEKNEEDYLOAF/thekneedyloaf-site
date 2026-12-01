@@ -1,5 +1,4 @@
-export const PLACEHOLDER_URL =
-  "https://thekneedyloaf.example/placeholder-replace-with-live-site-url";
+export const SITE_URL = "https://thekneedyloaf.com";
 
 export function formatMoney(cents) {
   const sign = cents < 0 ? "-" : "";
