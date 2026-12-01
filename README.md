@@ -21,7 +21,7 @@ Current figures:
 | Item | Price |
 | --- | --- |
 | Plain sourdough loaf | $10 |
-| Mix-in loaves: 3 cheese blend, jalapeño cheddar, cranberry pecan, guava and cream cheese, strawberry white chocolate, pepperoni and mozzarella | $13 |
+| Mix-in loaves: 3 cheese blend, jalapeño cheddar, cranberry pecan, guava and cream cheese, strawberry white chocolate, pepperoni and mozzarella | $14 |
 | Sandwich bread, unsliced | $10 |
 | Plain bagels | $3 each / $16 half dozen / $30 dozen |
 | Mix-in bagels (everything, cheddar jalapeño, cinnamon raisin) | $3.75 each / $20 half dozen / $38 dozen |

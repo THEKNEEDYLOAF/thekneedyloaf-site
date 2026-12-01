@@ -1,5 +1,5 @@
 {
-  "_help": "Edit this file to change the menu. priceCents is cents: $10 = 1000, $3.50 = 350, $3.75 = 375. Each mix-in loaf is its own item at 1300 ($13). Add or delete an item to change flavors. minimumOrderCents is the pickup minimum. maxQty caps each +/- stepper. grantsFreeCookie marks items that qualify for the free-cookie offer. freeCookie.mode is \"once\" (one per order) or \"per-loaf\" (one per qualifying item). Set hidden to true to remove an item without deleting it. Option labels appear in the cart when an item has more than one option, and whenever the label is not \"Each\" (so Unsliced always shows). Put a photo on an item only when the picture is clearly that flavor; otherwise leave photos empty or use a generic alt. Payment is collected at pickup; this file does not charge anyone.",
+  "_help": "Edit this file to change the menu. priceCents is cents: $10 = 1000, $3.50 = 350, $3.75 = 375. Each mix-in loaf is its own item at 1400 ($14). Add or delete an item to change flavors. minimumOrderCents is the pickup minimum. maxQty caps each +/- stepper. grantsFreeCookie marks items that qualify for the free-cookie offer. freeCookie.mode is \"once\" (one per order) or \"per-loaf\" (one per qualifying item). Set hidden to true to remove an item without deleting it. Option labels appear in the cart when an item has more than one option, and whenever the label is not \"Each\" (so Unsliced always shows). Put a photo on an item only when the picture is clearly that flavor; otherwise leave photos empty or use a generic alt. Payment is collected at pickup; this file does not charge anyone.",
   "minimumOrderCents": 1000,
   "maxQty": 24,
   "paymentNote": "All orders are prepaid. Maria sends payment details when she confirms.",
@@ -176,7 +176,7 @@
         {
           "id": "each",
           "label": "Each",
-          "priceCents": 1300
+          "priceCents": 1400
         }
       ]
     },
@@ -198,7 +198,7 @@
         {
           "id": "each",
           "label": "Each",
-          "priceCents": 1300
+          "priceCents": 1400
         }
       ]
     },
@@ -220,7 +220,7 @@
         {
           "id": "each",
           "label": "Each",
-          "priceCents": 1300
+          "priceCents": 1400
         }
       ]
     },
@@ -242,7 +242,7 @@
         {
           "id": "each",
           "label": "Each",
-          "priceCents": 1300
+          "priceCents": 1400
         }
       ]
     },
@@ -264,7 +264,7 @@
         {
           "id": "each",
           "label": "Each",
-          "priceCents": 1300
+          "priceCents": 1400
         }
       ]
     },
@@ -286,7 +286,7 @@
         {
           "id": "each",
           "label": "Each",
-          "priceCents": 1300
+          "priceCents": 1400
         }
       ]
     },
