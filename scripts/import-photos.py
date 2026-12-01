@@ -14,7 +14,6 @@ ROOT = Path(__file__).resolve().parent.parent
 DEST = ROOT / "images"
 
 NAMES = {
-    "01-cheesy-loaf-crumb": "cheesy-loaf-crumb.jpg",
     "02-loaf-crumb-golden": "loaf-crumb-golden.jpg",
     "03-bagels": "bagels.jpg",
     "04-pepperoni-loaf": "pepperoni-loaf.jpg",

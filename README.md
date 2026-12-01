@@ -55,7 +55,7 @@ The bakery photos live in `assets/`. Cards and the photo gallery read paths from
 - Bagels: `bagels.jpg`, shown once above the bagel list, not on a single flavor
 - Large stuffed cookies: `cookies.jpg` (marshmallow in the center)
 - Spanish-style rolls: `rolls.jpg`
-- Gallery only: `cheesy-loaf-crumb.jpg` and `loaf-crumb-golden.jpg`. Those are extra crumb shots to look at.
+- Gallery only: `loaf-crumb-golden.jpg`. That's an extra crumb shot to look at.
 
 ## How orders work
 
