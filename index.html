@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Handcrafted sourdough & baked goods · Deltona, FL">
+  <meta name="theme-color" content="#E7D4BE">
+  <meta property="og:title" content="The Kneedy Loaf">
+  <meta property="og:description" content="Handcrafted sourdough & baked goods · Deltona, FL">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:alt" content="The Kneedy Loaf">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="1024">
+  <title>The Kneedy Loaf · Sourdough in Deltona, FL</title>
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Page">
+      <a href="#menu">Menu</a>
+      <a href="#photos">Photos</a>
+      <a href="#order">Order</a>
+      <a href="#pay">Pay</a>
+      <a href="#pickup">Pickup</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:+13863317118">Call</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="site-title">
+      <div class="hero-copy">
+        <h1 class="logo-wrap" id="site-title">
+          <img class="logo" src="assets/logo-wordmark.png" alt="The Kneedy Loaf" width="2592" height="623">
+        </h1>
+        <p class="lede">Sourdough and baked goods from Maria, for home pickup in Deltona.</p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="#menu">See the menu</a>
+          <a class="btn btn-gold" href="https://ig.me/m/thekneedyloaf" target="_blank" rel="noopener noreferrer">Order on Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+        </div>
+        <p class="hero-phone"><a href="tel:+13863317118">Call or text +1 (386) 331-7118</a></p>
+      </div>
+      <figure class="hero-photo">
+        <img
+          src="assets/scored-loaf.jpg"
+          alt="A round sourdough loaf with a scored, flour-dusted crust."
+          width="900"
+          height="1200"
+          fetchpriority="high"
+          decoding="async"
+          onload="document.querySelector('.hero').classList.add('has-photo')"
+          onerror="this.closest('figure').remove()">
+      </figure>
+    </section>
+
+    <section class="section" id="fresh" aria-labelledby="fresh-title">
+      <h2 id="fresh-title">Fresh each week</h2>
+      <p class="intro">Maria bakes sourdough and a few other goods in Deltona. Order ahead for home pickup. Orders close every Wednesday at 5:00 PM for that Saturday's pickup, and all orders are prepaid.</p>
+      <ul class="highlights" id="highlights"></ul>
+    </section>
+
+    <section class="section" id="menu" aria-labelledby="menu-title">
+      <h2 id="menu-title">The menu</h2>
+      <p class="intro" id="menu-intro">Add what you want with the plus and minus buttons. The total updates in your pickup cart.</p>
+      <div id="menu-root">
+        <p id="menu-status"></p>
+      </div>
+    </section>
+
+    <section class="section" id="photos" aria-labelledby="photos-title">
+      <h2 id="photos-title">Photos</h2>
+      <p class="intro">Loaves and bakes from the kitchen. The cheese crumbs and the sun-dried tomato loaf are here to look at. They are not on the menu.</p>
+      <div id="photo-grid" class="photo-grid"></div>
+    </section>
+
+    <section class="section" id="order" aria-labelledby="order-title">
+      <h2 id="order-title">How to order</h2>
+      <p class="intro">Orders close every Wednesday at 5:00 PM for that Saturday's pickup. Orders placed after the cutoff go into the next bake, with pickup the following Saturday. Two ways to order: message Maria on Instagram, or build a pickup order here. Either way, all orders are prepaid: Maria sends payment details when she confirms.</p>
+
+      <div class="ig-panel">
+        <p class="kicker">Direct message</p>
+        <a class="btn btn-dark btn-block" href="https://ig.me/m/thekneedyloaf" target="_blank" rel="noopener noreferrer">Order on Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+        <p class="fine">Opens a message to <a href="https://instagram.com/thekneedyloaf" target="_blank" rel="noopener noreferrer">@thekneedyloaf<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+      </div>
+
+      <div class="or-rule" role="separator"><span>or send a pickup order</span></div>
+
+      <noscript>
+        <p class="notice">The pickup cart needs JavaScript. Call or text <a href="tel:+13863317118">+1 (386) 331-7118</a>, or use the Instagram button above.</p>
+      </noscript>
+
+      <form id="order-form" class="receipt" novalidate>
+        <h3 id="cart-heading">Your pickup cart</h3>
+        <div id="cart-lines"></div>
+        <p class="total" id="cart-total" aria-hidden="true"></p>
+        <p class="minimum" id="minimum-note"></p>
+        <p class="sr-only" id="cart-live" aria-live="polite"></p>
+
+        <div class="honey" aria-hidden="true">
+          <label for="company">Company</label>
+          <input id="company" name="_honey" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div id="form-error" class="notice notice-alert" role="alert" hidden></div>
+
+        <div class="field">
+          <label for="customer-name">Name</label>
+          <input id="customer-name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+          <p id="name-error" class="error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="customer-phone">Phone</label>
+          <input id="customer-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="phone-error">
+          <p id="phone-error" class="error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="pickup-day">Preferred pickup day</label>
+          <select id="pickup-day" name="pickup-day" required aria-describedby="day-error day-hint"><option value="">Choose a Saturday</option></select>
+          <p id="day-hint" class="fine">Orders close Wednesday at 5:00 PM. Maria will confirm your order, then send the pickup address.</p>
+          <p id="day-error" class="error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="order-notes">Notes <span class="optional">(optional)</span></label>
+          <textarea id="order-notes" name="notes" maxlength="800" rows="4" placeholder="Allergies, which loaf is in a bundle, or anything else Maria should know."></textarea>
+        </div>
+
+        <button id="submit-order" class="btn btn-dark btn-block" type="submit">Send pickup order</button>
+        <p class="fine pay-note">All orders are prepaid. Sending this form does not charge a card; Maria confirms your order, then you pay by Cash App or Zelle (see How to pay).</p>
+        <button id="clear-cart" class="text-btn" type="button" hidden>Clear cart</button>
+      </form>
+
+      <div id="order-success" class="receipt success" hidden tabindex="-1">
+        <h3>Your order is on its way</h3>
+        <p id="success-lead"></p>
+        <p id="success-recap" class="recap"></p>
+        <p>Keep this summary until Maria confirms the day and sends the address and payment details. Orders are prepaid.</p>
+        <p class="fine">Need her sooner? Call or text <a href="tel:+13863317118">+1 (386) 331-7118</a>, or <a href="https://ig.me/m/thekneedyloaf" target="_blank" rel="noopener noreferrer">message her on Instagram<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+        <button id="another-order" class="btn btn-gold btn-block" type="button">Start another order</button>
+      </div>
+    </section>
+
+    <section class="section" id="pay" aria-labelledby="pay-title">
+      <h2 id="pay-title">How to pay</h2>
+      <p class="intro">All orders are prepaid. Once Maria confirms your order and total, pay with Cash App or Zelle by scanning a code below. Please put your name in the payment note.</p>
+      <div class="pay-grid">
+        <figure class="pay-card"><img src="assets/pay-cashapp.png" alt="Cash App QR code for The Kneedy Loaf" width="485" height="600" loading="lazy"><figcaption>Cash App</figcaption></figure>
+        <figure class="pay-card"><img src="assets/pay-zelle.png" alt="Zelle QR code for The Kneedy Loaf, LLC" width="485" height="600" loading="lazy"><figcaption>Zelle (in your bank's app)</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="pickup" aria-labelledby="pickup-title">
+      <h2 id="pickup-title">Pickup</h2>
+      <p class="pickup-line">Home pickup in Deltona, FL, exact address sent after your order is confirmed.</p>
+      <p>Order by Wednesday at 5:00 PM for Saturday pickup. Everything is baked fresh, so the cutoff is firm: later orders go to the following Saturday. All orders are prepaid. The minimum order is <span id="pickup-minimum">$10</span>.</p>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p class="intro">Maria at The Kneedy Loaf.</p>
+      <div class="contact-actions">
+        <a class="btn btn-dark" href="tel:+13863317118">Call +1 (386) 331-7118</a>
+        <a class="btn btn-gold" href="sms:+13863317118">Text +1 (386) 331-7118</a>
+        <a class="btn btn-line" href="https://instagram.com/thekneedyloaf" target="_blank" rel="noopener noreferrer">Instagram @thekneedyloaf<span class="sr-only"> (opens in a new tab)</span></a>
+        <a class="btn btn-line" href="https://ig.me/m/thekneedyloaf" target="_blank" rel="noopener noreferrer">Order on Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="wordmark footer-name">The Kneedy Loaf</p>
+    <p>Deltona, FL</p>
+    <p class="legal">Made in a cottage food operation that is not subject to Florida's food safety regulations.</p>
+    <figure class="qr">
+      <img src="qr/qrcode.svg" width="168" height="168" alt="Placeholder QR code for The Kneedy Loaf website. It does not open a live address yet.">
+      <figcaption>Placeholder QR code. Make a new one after this page has a public address, then replace this image.</figcaption>
+    </figure>
+  </footer>
+
+  <a class="cart-bar" id="cart-bar" href="#order" hidden>
+    <span id="cart-bar-text">Cart is empty</span>
+    <span id="cart-bar-action">See the menu</span>
+  </a>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

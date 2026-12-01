@@ -1,0 +1,533 @@
+{
+  "_help": "Edit this file to change the menu. priceCents is cents: $10 = 1000, $3.50 = 350, $3.75 = 375. Each mix-in loaf is its own item at 1300 ($13). Add or delete an item to change flavors. minimumOrderCents is the pickup minimum. maxQty caps each +/- stepper. grantsFreeCookie marks items that qualify for the free-cookie offer. freeCookie.mode is \"once\" (one per order) or \"per-loaf\" (one per qualifying item). Set hidden to true to remove an item without deleting it. Option labels appear in the cart when an item has more than one option, and whenever the label is not \"Each\" (so Unsliced always shows). Put a photo on an item only when the picture is clearly that flavor; otherwise leave photos empty or use a generic alt. Payment is collected at pickup; this file does not charge anyone.",
+  "minimumOrderCents": 1000,
+  "maxQty": 24,
+  "paymentNote": "All orders are prepaid. Maria sends payment details when she confirms.",
+  "freeCookie": {
+    "label": "Free cookie with an artisan loaf",
+    "mode": "once"
+  },
+  "offer": {
+    "title": "Free cookie with any artisan loaf",
+    "detail": "Add a qualifying loaf and the cookie is included in your cart."
+  },
+  "categoryPhotos": {
+    "Bagels": {
+      "src": "assets/bagels.jpg",
+      "alt": "Bagels cooling on a wire rack.",
+      "width": 900,
+      "height": 1200
+    }
+  },
+  "gallery": [
+    {
+      "src": "assets/scored-loaf.jpg",
+      "alt": "A round sourdough loaf with a scored, flour-dusted crust.",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "src": "assets/two-loaves.jpg",
+      "alt": "Two sourdough loaves on a cooling rack.",
+      "width": 675,
+      "height": 1200
+    },
+    {
+      "src": "assets/plain-crumb.jpg",
+      "alt": "The open crumb of a sliced plain sourdough loaf.",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "src": "assets/jalapeno-cheddar.jpg",
+      "alt": "A jalapeño cheddar sourdough loaf with melted cheese and green pepper on the crust.",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "src": "assets/cranberry-pecan.jpg",
+      "alt": "A sliced cranberry pecan sourdough loaf, with fruit and nuts through the crumb.",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "src": "assets/pepperoni-loaf.jpg",
+      "alt": "A sliced sourdough loaf with pepperoni in the crumb.",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "src": "assets/pumpkin-loaf.jpg",
+      "alt": "A pumpkin-shaped sourdough loaf with a cinnamon stick in the center.",
+      "width": 1200,
+      "height": 1050
+    },
+    {
+      "src": "assets/bagels.jpg",
+      "alt": "Bagels cooling on a wire rack.",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "src": "assets/rolls.jpg",
+      "alt": "Spanish-style rolls on a cooling rack.",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "src": "assets/cookies.jpg",
+      "alt": "Chocolate chip cookies with marshmallow in the center.",
+      "width": 675,
+      "height": 1200
+    },
+    {
+      "src": "assets/cheesy-loaf-crumb.jpg",
+      "alt": "The crumb of a sourdough loaf with melted cheese.",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "src": "assets/loaf-crumb-golden.jpg",
+      "alt": "A sliced sourdough loaf with a golden crumb and cheese.",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "src": "assets/sundried-tomato.jpg",
+      "alt": "A sourdough loaf with sun-dried tomato on the crust.",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "src": "assets/guava-cream-cheese.jpg",
+      "alt": "Guava and cream cheese sourdough loaf.",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "src": "assets/strawberry-white-chocolate.jpg",
+      "alt": "Strawberry white chocolate sourdough loaf.",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "src": "assets/sandwich-bread.jpg",
+      "alt": "Sourdough sandwich bread loaf, unsliced.",
+      "width": 900,
+      "height": 1200
+    }
+  ],
+  "items": [
+    {
+      "id": "plain-loaf",
+      "name": "Plain sourdough loaf",
+      "category": "Loaves",
+      "blurb": "A classic sourdough loaf.",
+      "grantsFreeCookie": true,
+      "photos": [
+        {
+          "src": "assets/scored-loaf.jpg",
+          "alt": "A round sourdough loaf with a scored, flour-dusted crust.",
+          "width": 900,
+          "height": 1200
+        },
+        {
+          "src": "assets/two-loaves.jpg",
+          "alt": "Two sourdough loaves on a cooling rack.",
+          "width": 675,
+          "height": 1200
+        },
+        {
+          "src": "assets/plain-crumb.jpg",
+          "alt": "The open crumb of a sliced plain sourdough loaf.",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "options": [
+        {
+          "id": "each",
+          "label": "Each",
+          "priceCents": 1000
+        }
+      ]
+    },
+    {
+      "id": "three-cheese-loaf",
+      "name": "3 cheese blend sourdough loaf",
+      "category": "Loaves",
+      "blurb": "",
+      "grantsFreeCookie": true,
+      "photos": [],
+      "options": [
+        {
+          "id": "each",
+          "label": "Each",
+          "priceCents": 1300
+        }
+      ]
+    },
+    {
+      "id": "jalapeno-cheddar-loaf",
+      "name": "Jalapeño cheddar sourdough loaf",
+      "category": "Loaves",
+      "blurb": "",
+      "grantsFreeCookie": true,
+      "photos": [
+        {
+          "src": "assets/jalapeno-cheddar.jpg",
+          "alt": "A jalapeño cheddar sourdough loaf with melted cheese and green pepper on the crust.",
+          "width": 900,
+          "height": 1200
+        }
+      ],
+      "options": [
+        {
+          "id": "each",
+          "label": "Each",
+          "priceCents": 1300
+        }
+      ]
+    },
+    {
+      "id": "cranberry-pecan-loaf",
+      "name": "Cranberry pecan sourdough loaf",
+      "category": "Loaves",
+      "blurb": "",
+      "grantsFreeCookie": true,
+      "photos": [
+        {
+          "src": "assets/cranberry-pecan.jpg",
+          "alt": "A sliced cranberry pecan sourdough loaf, with fruit and nuts through the crumb.",
+          "width": 900,
+          "height": 1200
+        }
+      ],
+      "options": [
+        {
+          "id": "each",
+          "label": "Each",
+          "priceCents": 1300
+        }
+      ]
+    },
+    {
+      "id": "guava-cream-cheese-loaf",
+      "name": "Guava and cream cheese sourdough loaf",
+      "category": "Loaves",
+      "blurb": "",
+      "grantsFreeCookie": true,
+      "photos": [
+        {
+          "src": "assets/guava-cream-cheese.jpg",
+          "alt": "Guava and cream cheese sourdough loaf.",
+          "width": 900,
+          "height": 1200
+        }
+      ],
+      "options": [
+        {
+          "id": "each",
+          "label": "Each",
+          "priceCents": 1300
+        }
+      ]
+    },
+    {
+      "id": "strawberry-white-chocolate-loaf",
+      "name": "Strawberry white chocolate sourdough loaf",
+      "category": "Loaves",
+      "blurb": "",
+      "grantsFreeCookie": true,
+      "photos": [
+        {
+          "src": "assets/strawberry-white-chocolate.jpg",
+          "alt": "Strawberry white chocolate sourdough loaf.",
+          "width": 900,
+          "height": 1200
+        }
+      ],
+      "options": [
+        {
+          "id": "each",
+          "label": "Each",
+          "priceCents": 1300
+        }
+      ]
+    },
+    {
+      "id": "pepperoni-mozzarella-loaf",
+      "name": "Pepperoni and mozzarella sourdough loaf",
+      "category": "Loaves",
+      "blurb": "",
+      "grantsFreeCookie": true,
+      "photos": [
+        {
+          "src": "assets/pepperoni-loaf.jpg",
+          "alt": "A sliced sourdough loaf with pepperoni in the crumb.",
+          "width": 900,
+          "height": 1200
+        }
+      ],
+      "options": [
+        {
+          "id": "each",
+          "label": "Each",
+          "priceCents": 1300
+        }
+      ]
+    },
+    {
+      "id": "sandwich-bread",
+      "name": "Sandwich bread",
+      "category": "Loaves",
+      "badge": "Unsliced",
+      "blurb": "Unsliced.",
+      "grantsFreeCookie": true,
+      "photos": [
+        {
+          "src": "assets/sandwich-bread.jpg",
+          "alt": "Sourdough sandwich bread loaf, unsliced.",
+          "width": 900,
+          "height": 1200
+        }
+      ],
+      "options": [
+        {
+          "id": "unsliced",
+          "label": "Unsliced",
+          "priceCents": 1000
+        }
+      ]
+    },
+    {
+      "id": "seasonal-shaped-loaf",
+      "name": "Seasonal shaped loaf",
+      "category": "Loaves",
+      "badge": "Seasonal",
+      "blurb": "A shaped loaf for the season, such as pumpkin.",
+      "grantsFreeCookie": true,
+      "photos": [
+        {
+          "src": "assets/pumpkin-loaf.jpg",
+          "alt": "A pumpkin-shaped sourdough loaf with a cinnamon stick in the center.",
+          "width": 1200,
+          "height": 1050
+        }
+      ],
+      "options": [
+        {
+          "id": "each",
+          "label": "Each",
+          "priceCents": 1500
+        }
+      ]
+    },
+    {
+      "id": "plain-bagels",
+      "name": "Plain bagels",
+      "category": "Bagels",
+      "blurb": "",
+      "grantsFreeCookie": false,
+      "photos": [],
+      "options": [
+        {
+          "id": "each",
+          "label": "Each",
+          "priceCents": 300
+        },
+        {
+          "id": "half-dozen",
+          "label": "Half dozen",
+          "priceCents": 1600
+        },
+        {
+          "id": "dozen",
+          "label": "Dozen",
+          "priceCents": 3000
+        }
+      ]
+    },
+    {
+      "id": "everything-bagels",
+      "name": "Everything bagels",
+      "category": "Bagels",
+      "blurb": "",
+      "grantsFreeCookie": false,
+      "photos": [],
+      "options": [
+        {
+          "id": "each",
+          "label": "Each",
+          "priceCents": 375
+        },
+        {
+          "id": "half-dozen",
+          "label": "Half dozen",
+          "priceCents": 2000
+        },
+        {
+          "id": "dozen",
+          "label": "Dozen",
+          "priceCents": 3800
+        }
+      ]
+    },
+    {
+      "id": "cheddar-jalapeno-bagels",
+      "name": "Cheddar jalapeño bagels",
+      "category": "Bagels",
+      "blurb": "",
+      "grantsFreeCookie": false,
+      "photos": [],
+      "options": [
+        {
+          "id": "each",
+          "label": "Each",
+          "priceCents": 375
+        },
+        {
+          "id": "half-dozen",
+          "label": "Half dozen",
+          "priceCents": 2000
+        },
+        {
+          "id": "dozen",
+          "label": "Dozen",
+          "priceCents": 3800
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-raisin-bagels",
+      "name": "Cinnamon raisin bagels",
+      "category": "Bagels",
+      "blurb": "",
+      "grantsFreeCookie": false,
+      "photos": [],
+      "options": [
+        {
+          "id": "each",
+          "label": "Each",
+          "priceCents": 375
+        },
+        {
+          "id": "half-dozen",
+          "label": "Half dozen",
+          "priceCents": 2000
+        },
+        {
+          "id": "dozen",
+          "label": "Dozen",
+          "priceCents": 3800
+        }
+      ]
+    },
+    {
+      "id": "browned-butter-cookie",
+      "name": "Browned butter chocolate chip cookies",
+      "category": "Cookies",
+      "blurb": "",
+      "grantsFreeCookie": false,
+      "photos": [],
+      "options": [
+        {
+          "id": "each",
+          "label": "Each",
+          "priceCents": 350
+        },
+        {
+          "id": "half-dozen",
+          "label": "Half dozen",
+          "priceCents": 1800
+        }
+      ]
+    },
+    {
+      "id": "stuffed-cookie",
+      "name": "Large stuffed cookies",
+      "category": "Cookies",
+      "blurb": "Such as marshmallow.",
+      "grantsFreeCookie": false,
+      "photos": [
+        {
+          "src": "assets/cookies.jpg",
+          "alt": "Chocolate chip cookies with marshmallow in the center.",
+          "width": 675,
+          "height": 1200
+        }
+      ],
+      "options": [
+        {
+          "id": "each",
+          "label": "Each",
+          "priceCents": 450
+        },
+        {
+          "id": "half-dozen",
+          "label": "Half dozen",
+          "priceCents": 2400
+        }
+      ]
+    },
+    {
+      "id": "spanish-rolls",
+      "name": "Spanish-style rolls",
+      "category": "Rolls",
+      "blurb": "",
+      "grantsFreeCookie": false,
+      "photos": [
+        {
+          "src": "assets/rolls.jpg",
+          "alt": "Spanish-style rolls on a cooling rack.",
+          "width": 900,
+          "height": 1200
+        }
+      ],
+      "options": [
+        {
+          "id": "half-dozen",
+          "label": "Half dozen",
+          "priceCents": 1000
+        },
+        {
+          "id": "dozen",
+          "label": "Dozen",
+          "priceCents": 1800
+        }
+      ]
+    },
+    {
+      "id": "loaf-cookie-bundle",
+      "name": "Loaf + cookie bundle",
+      "category": "Extras",
+      "badge": "Bundle",
+      "featured": true,
+      "blurb": "A loaf plus a half dozen cookies. Say which kinds in the notes.",
+      "grantsFreeCookie": false,
+      "photos": [],
+      "options": [
+        {
+          "id": "each",
+          "label": "Each",
+          "priceCents": 2700
+        }
+      ]
+    },
+    {
+      "id": "dried-starter",
+      "name": "Dried sourdough starter",
+      "category": "Extras",
+      "blurb": "Dried sourdough starter, with instructions.",
+      "grantsFreeCookie": false,
+      "photos": [],
+      "options": [
+        {
+          "id": "each",
+          "label": "Each",
+          "priceCents": 1000
+        }
+      ]
+    }
+  ]
+}
