@@ -14,7 +14,7 @@ Open the site at the root of that server. On a phone, use the computer's address
 
 ## Edit prices and items
 
-All prices, names, and the pickup minimum live in [`data/menu.json`](data/menu.json). `priceCents` is cents, so `$10` is `1000`, `$3.50` is `350`, and `$3.75` is `375`.
+All prices, names, and the pickup minimum live in [`data/menu.json`](data/menu.json). `priceCents` is cents, so `$10` is `1000`, `$3` is `300`, and `$12` is `1200`.
 
 Current figures:
 
@@ -23,10 +23,10 @@ Current figures:
 | Plain sourdough loaf | $10 |
 | Mix-in loaves: 3 cheese blend, jalapeño cheddar, cranberry pecan, guava and cream cheese, strawberry white chocolate, pepperoni and mozzarella | $14 |
 | Sandwich bread, unsliced | $10 |
-| Plain bagels | $3 each / $16 half dozen / $30 dozen |
-| Mix-in bagels (everything, cheddar jalapeño, cinnamon raisin) | $3.75 each / $20 half dozen / $38 dozen |
-| Browned butter chocolate chip cookies | $3.50 each / $18 half dozen |
-| Large stuffed cookies (such as marshmallow) | $4.50 each / $24 half dozen |
+| Plain bagels | $10 box of 8 |
+| Mix-in bagels (everything, cheddar jalapeño, cinnamon raisin) | $12 box of 8 |
+| Browned butter chocolate chip cookies | $3 each / $16 half dozen |
+| Large stuffed cookies (such as marshmallow / s'more) | $3 each / $16 half dozen |
 | Spanish-style rolls | $10 half dozen / $18 dozen |
 | Dried sourdough starter, with instructions | $10 |
 | Seasonal shaped loaf (such as pumpkin) | $15 |

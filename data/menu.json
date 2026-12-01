@@ -1,5 +1,5 @@
 {
-  "_help": "Edit this file to change the menu. priceCents is cents: $10 = 1000, $3.50 = 350, $3.75 = 375. Each mix-in loaf is its own item at 1400 ($14). Add or delete an item to change flavors. minimumOrderCents is the pickup minimum. maxQty caps each +/- stepper. grantsFreeCookie marks items that qualify for the free-cookie offer. freeCookie.mode is \"once\" (one per order) or \"per-loaf\" (one per qualifying item). Set hidden to true to remove an item without deleting it. Option labels appear in the cart when an item has more than one option, and whenever the label is not \"Each\" (so Unsliced always shows). Put a photo on an item only when the picture is clearly that flavor; otherwise leave photos empty or use a generic alt. Payment is collected at pickup; this file does not charge anyone.",
+  "_help": "Edit this file to change the menu. priceCents is cents: $10 = 1000, $3 = 300, $12 = 1200. Each mix-in loaf is its own item at 1400 ($14). Bagels are sold as a box of 8. Add or delete an item to change flavors. minimumOrderCents is the pickup minimum. maxQty caps each +/- stepper. grantsFreeCookie marks items that qualify for the free-cookie offer. freeCookie.mode is \"once\" (one per order) or \"per-loaf\" (one per qualifying item). Set hidden to true to remove an item without deleting it. Option labels appear in the cart when an item has more than one option, and whenever the label is not \"Each\" (so Unsliced always shows). Put a photo on an item only when the picture is clearly that flavor; otherwise leave photos empty or use a generic alt. Payment is collected at pickup; this file does not charge anyone.",
   "minimumOrderCents": 1000,
   "maxQty": 24,
   "paymentNote": "All orders are prepaid. Maria sends payment details when she confirms.",
@@ -340,24 +340,14 @@
       "id": "plain-bagels",
       "name": "Plain bagels",
       "category": "Bagels",
-      "blurb": "",
+      "blurb": "Sold as a box of 8.",
       "grantsFreeCookie": false,
       "photos": [],
       "options": [
         {
-          "id": "each",
-          "label": "Each",
-          "priceCents": 300
-        },
-        {
-          "id": "half-dozen",
-          "label": "Half dozen",
-          "priceCents": 1600
-        },
-        {
-          "id": "dozen",
-          "label": "Dozen",
-          "priceCents": 3000
+          "id": "box-of-8",
+          "label": "Box of 8",
+          "priceCents": 1000
         }
       ]
     },
@@ -365,24 +355,14 @@
       "id": "everything-bagels",
       "name": "Everything bagels",
       "category": "Bagels",
-      "blurb": "",
+      "blurb": "Sold as a box of 8.",
       "grantsFreeCookie": false,
       "photos": [],
       "options": [
         {
-          "id": "each",
-          "label": "Each",
-          "priceCents": 375
-        },
-        {
-          "id": "half-dozen",
-          "label": "Half dozen",
-          "priceCents": 2000
-        },
-        {
-          "id": "dozen",
-          "label": "Dozen",
-          "priceCents": 3800
+          "id": "box-of-8",
+          "label": "Box of 8",
+          "priceCents": 1200
         }
       ]
     },
@@ -390,24 +370,14 @@
       "id": "cheddar-jalapeno-bagels",
       "name": "Cheddar jalapeño bagels",
       "category": "Bagels",
-      "blurb": "",
+      "blurb": "Sold as a box of 8.",
       "grantsFreeCookie": false,
       "photos": [],
       "options": [
         {
-          "id": "each",
-          "label": "Each",
-          "priceCents": 375
-        },
-        {
-          "id": "half-dozen",
-          "label": "Half dozen",
-          "priceCents": 2000
-        },
-        {
-          "id": "dozen",
-          "label": "Dozen",
-          "priceCents": 3800
+          "id": "box-of-8",
+          "label": "Box of 8",
+          "priceCents": 1200
         }
       ]
     },
@@ -415,24 +385,14 @@
       "id": "cinnamon-raisin-bagels",
       "name": "Cinnamon raisin bagels",
       "category": "Bagels",
-      "blurb": "",
+      "blurb": "Sold as a box of 8.",
       "grantsFreeCookie": false,
       "photos": [],
       "options": [
         {
-          "id": "each",
-          "label": "Each",
-          "priceCents": 375
-        },
-        {
-          "id": "half-dozen",
-          "label": "Half dozen",
-          "priceCents": 2000
-        },
-        {
-          "id": "dozen",
-          "label": "Dozen",
-          "priceCents": 3800
+          "id": "box-of-8",
+          "label": "Box of 8",
+          "priceCents": 1200
         }
       ]
     },
@@ -447,12 +407,12 @@
         {
           "id": "each",
           "label": "Each",
-          "priceCents": 350
+          "priceCents": 300
         },
         {
           "id": "half-dozen",
           "label": "Half dozen",
-          "priceCents": 1800
+          "priceCents": 1600
         }
       ]
     },
@@ -474,12 +434,12 @@
         {
           "id": "each",
           "label": "Each",
-          "priceCents": 450
+          "priceCents": 300
         },
         {
           "id": "half-dozen",
           "label": "Half dozen",
-          "priceCents": 2400
+          "priceCents": 1600
         }
       ]
     },
